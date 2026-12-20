@@ -1,0 +1,1 @@
+Preview 전용 추가 보완. 변경: index.html, assets/ag-unified.webp, assets/profile.webp, llms.txt, functions/_middleware.js. 기존 원본 이미지 유지. ARD 서비스 미제공으로 404 반환. Preview noindex 유지, 운영 배포 후 SEO 재검사. 실제 성능/접근성/자동 갱신은 배포 후 확인 필요.
